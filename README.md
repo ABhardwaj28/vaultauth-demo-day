@@ -2,12 +2,17 @@
 
 A 13-slide presentation covering the VaultAuth SSO landing site: the problem, the identity model, the interactive product demo, the four-layer architecture, the truth pass on claims, the developer surface, and the roadmap.
 
+**Live:** https://abhardwaj28.github.io/vaultauth-demo-day/
+
 ## Files
 
 | File | Purpose |
 | --- | --- |
+| `index.html` | Root entry point; redirects to the deck on GitHub Pages. |
 | `demo-day.html` | The presentation. Self-contained, browser-based, works offline. |
 | `demo-day.pdf` | The same 13 slides exported for proofreading and handout printing (16:9 pages). |
+
+GitHub Pages is configured in repository settings to deploy from the `main` branch, at the root directory.
 
 ## Presenting
 
